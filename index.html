@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+    <title>Spotify - Web Player: Music for everyone</title>
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left">
+            <div class="close">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="white" class="invert">
+                    <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+                </svg>
+            </div>
+            <div class="home bg-grey rounded m-1 p-1">
+                <div class="logo">
+                    <svg width="110" height="33" viewBox="0 0 110 33" fill="white" class="invert">
+                        <path d="M35.017 10.017h-3.103v12.966h3.103c1.622 0 2.9-.4 3.836-1.2.936-.8 1.404-1.833 1.404-3.1 0-1.267-.468-2.3-1.404-3.1-.936-.8-2.214-1.2-3.836-1.2zm-.28 8.246c-.28.186-.622.28-1.025.28h-1.404v-4.966h1.404c.403 0 .745.093 1.025.28.28.186.42.44.42.76 0 .32-.14.574-.42.76zm9.128-8.246h-4.966v12.966h1.683v-5.6h3.283c1.622 0 2.9-.4 3.836-1.2.936-.8 1.404-1.833 1.404-3.1 0-1.267-.468-2.3-1.404-3.1-.936-.8-2.214-1.2-3.836-1.2zm-.28 4.966c-.28.186-.622.28-1.025.28h-1.683v-3.5h1.683c.403 0 .745.093 1.025.28.28.186.42.44.42.76 0 .32-.14.574-.42.76zm12.966 3.22v-3.22h-5.6v12.966h1.683v-4.966h3.917v-1.68h-3.917v-3.1h5.6zm9.506-3.22c-1.622 0-2.9.4-3.836 1.2-.936.8-1.404 1.833-1.404 3.1v5.466h1.683v-5.466c0-.32.14-.574.42-.76.28-.186.622-.28 1.025-.28.403 0 .745.093 1.025.28.28.186.42.44.42.76v5.466h1.683v-5.466c0-1.267-.468-2.3-1.404-3.1-.936-.8-2.214-1.2-3.836-1.2z"/>
+                        <circle cx="8" cy="16" r="8" fill="white"/>
+                    </svg>
+                </div>
+                <ul>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white" class="invert">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                        </svg>
+                        Home
+                    </li>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white" class="invert">
+                            <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                        </svg>
+                        Search
+                    </li>
+                </ul>
+            </div>
+
+            <div class="library bg-grey rounded m-1 p-1">
+                <div class="heading">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="white" class="invert">
+                        <path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9h-4v4h-2v-4H9V9h4V5h2v4h4v2z"/>
+                    </svg>
+                    <h2>
+                        Your Library
+                    </h2>
+                </div>
+
+                <div class="songList">
+
+                    <ul>
+
+                    </ul>
+                </div>
+
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/jp/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/privacy/"><span>Privacy Center</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/jp/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/legal/privacy-policy/#s3"><span>About Ads</span></a></div>
+                    <div><a href="https://www.spotify.com/jp/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+
+
+        </div>
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="nav">
+                    <div class="hamburgerContainer">
+
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="white" class="invert hamburger">
+                            <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+                        </svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M15 6L9.70711 11.2929C9.37377 11.6262 9.20711 11.7929 9.20711 12C9.20711 12.2071 9.37377 12.3738 9.70711 12.7071L15 18"
+                                stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M9 18L14.2929 12.7071C14.6262 12.3738 14.7929 12.2071 14.7929 12C14.7929 11.7929 14.6262 11.6262 14.2929 11.2929L9 6"
+                                stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button class="signupbtn">Sign up</button>
+                    <button class="loginbtn">Log in</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <div class="searchContainer" style="display: none;">
+                    <input type="text" id="searchInput" placeholder="What do you want to listen to?">
+                </div>
+                <h1 id="pageTitle">Spotify Playlists</h1>
+                <div class="cardContainer">  </div>
+                <div class="playbar">
+                    <div class="seekbar">
+                        <div class="circle">
+
+                        </div>
+                    </div>
+                    <div class="abovebar">
+
+
+                        <div class="songinfo">
+
+                        </div>
+                        <div class="songbuttons">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" id="shuffle" style="cursor: pointer; opacity: 0.7;" title="Shuffle">
+                                <path d="M10.59 9.17L5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41l-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z"/>
+                            </svg>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" id="previous" style="cursor: pointer;">
+                                <path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/>
+                            </svg>
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="white" id="play" style="cursor: pointer;">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" id="next" style="cursor: pointer;">
+                                <path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/>
+                            </svg>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white" id="repeat" style="cursor: pointer; opacity: 0.7;" title="Repeat">
+                                <path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/>
+                            </svg>
+                        </div>
+                        <div class="timevol">
+
+                       
+                        <div class="songtime">
+
+                        </div>
+                        <div class="volume">
+                            <svg width="25" height="25" viewBox="0 0 24 24" fill="white">
+                                <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                            </svg>
+                            <div class="range">
+                                <input type="range" name="volume" id="volumeSlider" min="0" max="100" value="50">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
